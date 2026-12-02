@@ -1,22 +1,5 @@
 #!/usr/bin/env python3
 """
-footprint_audit.py — Audit jejak digital DIRI SENDIRI (atau subjek yang
-sudah memberi izin tertulis).
-
-Yang dilakukan:
-  1. Cek username milik subjek di ratusan situs (Sherlock, jika terpasang).
-  2. Cari nama / email / nomor HP / alamat subjek via Google Custom Search
-     API resmi (bukan scraping halaman Google).
-  3. Buka setiap halaman hasil (taat robots.txt) dengan requests +
-     BeautifulSoup4, lalu cek data pribadi mana yang TERBUKA di halaman itu.
-  4. Cek kebocoran email di Have I Been Pwned (jika ada API key).
-  5. Tulis REPORT.md berisi temuan + langkah penghapusan.
-
-Yang sengaja TIDAK dilakukan:
-  - mengunduh foto, pengenalan wajah, atau geolokasi foto subjek;
-  - login / scraping Facebook & Instagram (melanggar ToS); halaman mereka
-    hanya dicatat dari snippet hasil pencarian.
-
 Pemakaian:
   python3 -I footprint_audit.py --config subject.json --i-am-the-subject
   python3 -I footprint_audit.py --config subject.json --consent-file izin.pdf
