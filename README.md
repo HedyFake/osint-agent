@@ -69,6 +69,7 @@ foto, dan login/scraping Facebook, Instagram, LinkedIn, TikTok, X
 osint-agent/
 ├── README.md ← file ini
 ├── SKILL.md ← manifest skill (untuk Claude Code / Hermes)
+|── SKILL1.md 
 ├── scripts/
 │ ├── google_dork.py ← Google CSE (resmi) wrapper
 │ ├── profile_scraper.py ← scraper bio publik (BS4)
