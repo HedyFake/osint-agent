@@ -291,3 +291,5 @@ Format JSON (untuk agent/otomasi):
 | 6. Cocokkan | Geolocation & Mapping | Google Maps, Street View, Mapillary |
 | Khusus video | Images / Videos / Docs | FFmpeg (keyframe), InVID keyframes |
 | Khusus audio | Audio & Voice Analysis | thunderprint (petir → lokasi) |
+
+BACA [`SKILL2.md`](SKILL2.md) sebelum memakai.
