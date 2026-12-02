@@ -99,12 +99,12 @@ osint-agent/
 │ ├── image_fetch.sh ← download + kitty icat
 │ └── merge_report.py ← gabung JSON → REPORT.md
 ├── references/
-│ ├── TOOLS.md ← instalasi lengkap
+│ 
 │ ├── PLATFORMS.md ← template URL platform
-│ ├── LEGAL_NOTES.md ← checklist legal
-│ └── TOOLS_CATALOG.md ← katalog tools (lihat §5)
+│ 
+│ 
 └── templates/
-└── biodata_template.txt
+  └── subject.example.json
 ```
  **👤 Identitas & Jejak Orang**
   - [Username Investigation](#username-investigation) — 28
