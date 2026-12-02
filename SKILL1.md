@@ -113,7 +113,10 @@ def main():
 
 if __name__ == "__main__":
     main()
-4.2 Penggunaan
+
+```
+
+# 4.2 Penggunaan
 bash
 # Step 0 saja (gratis, akurat jika ada GPS)
 python scripts/geolocate.py photo.jpg --provider none -o out_geo.json
