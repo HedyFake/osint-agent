@@ -1,0 +1,9 @@
+{
+  "full_name": "Nama Lengkap Anda",
+  "city": "Surabaya",
+  "usernames": ["username_anda"],
+  "emails": ["anda@example.com"],
+  "phones": ["0812-0000-0000"],
+  "addresses": ["Jl. Contoh No. 1"],
+  "birthdates": ["1 Januari 2000"]
+}
