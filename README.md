@@ -175,12 +175,7 @@ Hasil:
 - `audit_out/REPORT.md` — laporan yang bisa dibaca
 - `audit_out/findings.json` — data mentah
 
-## Setelah audit
-
-Ikuti [`references/REMEDIATION.md`](references/REMEDIATION.md): Google
-*Results about you*, pengaturan privasi Facebook/Instagram/LinkedIn,
-permintaan penghapusan berdasarkan UU PDP No. 27/2022, dan langkah setelah
-email bocor. Ulangi audit 1–2 bulan sekali.
+berikan data diri yang lengkap dan jelas
 
 ## Lisensi
 
