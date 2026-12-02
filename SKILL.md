@@ -239,3 +239,5 @@ text
 | **Kombinasi dengan reverse image** | Manual | Manual | ✅ built-in | Manual | Manual |
 
 ---
+
+Baca [`SKILL1.md`](SKILL1.md) sebelum memakai.
