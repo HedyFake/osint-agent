@@ -9,36 +9,23 @@ target_os: [linux, debian, ubuntu, macos]
 
 # OSINT Agent Skill
 
-## Kapan skill ini aktif
 
-- "cek data pribadi saya yang bocor di internet"
-- "audit jejak digital saya / akun saya"
-- "apa saja yang muncul kalau orang mencari nama saya"
+- "cek data yang bocor di internet"
+
 - "nomor HP / alamat saya muncul di mana saja"
 
-## Aturan (wajib)
 
-1. **Subjek = pengguna sendiri**, atau orang yang sudah memberi izin tertulis
-   (`--consent-file`). Jika pengguna meminta audit atas orang lain tanpa izin,
-   tolak dan tawarkan audit untuk diri pengguna sendiri.
-2. Tidak mengunduh foto, tidak pengenalan wajah, tidak geolokasi foto subjek.
-3. Tidak login / scraping Facebook, Instagram, LinkedIn, TikTok, X; halaman
-   mereka hanya dinilai dari judul + snippet hasil pencarian.
-4. Pencarian Google memakai Custom Search JSON API resmi, bukan scraping HTML.
-5. Situs lain dibuka dengan requests + BeautifulSoup4, taat `robots.txt`,
-   jeda 1 detik per halaman.
 
 ## Workflow
 
 ```
-[1] Isi subject.json → [2] Jalankan audit → [3] Baca REPORT.md → [4] Tutup kebocoran → [5] Ulangi berkala
+[1] Isi subject.json → [2] Jalankan audit → [3] Baca semua file → [4] cari kebocoran → [5] Ulangi berkala
 ```
 
 ### 1. Siapkan data subjek
 
 ```bash
 cp osint-agent/templates/subject.example.json subject.json
-# isi dengan data ANDA sendiri
 ```
 
 ### 2. Jalankan
@@ -57,19 +44,27 @@ python3 -I osint-agent/scripts/footprint_audit.py \
 `--pages` = jumlah halaman hasil per kueri (maks 10, batas Custom Search API).
 Kueri yang dijalankan: nama (+kota), nama di facebook/instagram/linkedin,
 nama `filetype:pdf`, tiap email, tiap nomor HP (format 08…, +62…, 08xx-xxxx-xxxx),
-tiap alamat, tiap username.
+tiap alamat, tiap username.Tempat, Tanggal Lahir: Surabaya, 14 Mei 1999
+  • Jenis Kelamin: Laki-laki
+  • Agama: Islam
+  • Status Perkawinan: Belum Menikah
+  • Kewarganegaraan: Indonesia
+  • Tinggi / Berat Badan: 172 cm / 65 kg
+  • Golongan Darah: O
+  • Alamat KTP: Jl. Ngagel Jaya Selatan No. 24, Pucang Sewu, Gubeng, Surabaya, Jawa Timur 60283
+  • Alamat Domisili: Jl. Ngagel Jaya Selatan No. 24, Pucang Sewu, Gubeng, Surabaya, Jawa Timur 60283
+  • Nomor Telepon / WhatsApp: 0812-3456-7890
+  • Email: bagas.pratama@email.com
+  B. Riwayat Pendidikan
+  C. Pengalaman Kerja
+  D. Pengalaman Organisasi
+  E. Kemampuan (Skills)
+  F. Prestasi
+
 
 ### 3. Baca hasil
+semua selengkapnya
 
-- `audit_out/REPORT.md` — temuan diurutkan per tingkat:
-  - **TINGGI**: nomor HP, alamat rumah, tanggal lahir terbuka
-  - **SEDANG**: email terbuka
-  - **RENDAH**: hanya nama / username
-- `audit_out/findings.json` — data mentah.
+Saat merangkum ke pengguna: berikan susunan yang rapi,berikan juga foto foto yang di unduh dari sosial media
 
-Saat merangkum ke pengguna: sebut jumlah temuan TINGGI dulu, lalu langkah
-penghapusan yang paling berdampak. Lihat `references/REMEDIATION.md`.
 
-### 4. Tutup kebocoran
-
-Ikuti kolom "Cara menutup" di laporan dan `references/REMEDIATION.md`.
