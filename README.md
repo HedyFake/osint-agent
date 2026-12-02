@@ -1,43 +1,136 @@
 # 🛡️ OSINT Agent — Audit Jejak Digital
 
-Skill/plugin (Hermes / Claude Code) untuk **mengaudit jejak digital diri sendiri**:
-apa saja data pribadi Anda yang bisa ditemukan orang lain di internet, seberapa
-berbahaya, dan bagaimana cara menutupnya.
+Skill/plugin (Hermes / Claude Code) untuk **mengaudit jejak digital**:
+apa saja data pribadi Anda yang bisa ditemukan orang lain di internet, 
 
-> ⚠️ **Hanya untuk data Anda sendiri**, atau orang yang sudah memberi izin
-> tertulis. Skrip menolak berjalan tanpa `--i-am-the-subject` atau
-> `--consent-file`.
+
 
 ## Fitur
 
 | Langkah | Alat | Keterangan |
 |---|---|---|
 | Cek username | [Sherlock](https://github.com/sherlock-project/sherlock) | Akun dengan username Anda di ratusan situs (opsional) |
-| Pencarian web | Google Custom Search JSON API | Nama, email, nomor HP (08…, +62…, 08xx-xxxx-xxxx), alamat, username; 1–10 halaman per kueri |
+| Pencarian web | Google Custom Search JSON API | Nama, email, nomor HP (08…, +62…, 08xx-xxxx-xxxx), alamat, username; 1–10 halaman per kueri   BIODATA DIRI
+   A. Data Pribadi
+
+  • Nama Lengkap: Bagas Pratama Wijaya, S.Ak.
+  • Nama Panggilan: Bagas
+  • Tempat, Tanggal Lahir: Surabaya, 14 Mei 1999
+  • Jenis Kelamin: Laki-laki
+  • Agama: Islam
+  • Status Perkawinan: Belum Menikah
+  • Kewarganegaraan: Indonesia
+  • Tinggi / Berat Badan: 172 cm / 65 kg
+  • Golongan Darah: O
+  • Alamat KTP: Jl. Ngagel Jaya Selatan No. 24, Pucang Sewu, Gubeng, Surabaya, Jawa Timur 60283
+  • Alamat Domisili: Jl. Ngagel Jaya Selatan No. 24, Pucang Sewu, Gubeng, Surabaya, Jawa Timur 60283
+  • Nomor Telepon / WhatsApp: 0812-3456-7890
+  • Email: bagas.pratama@email.com
+
+  B. Riwayat Pendidikan
+
+  • S1 Akuntansi – Universitas Airlangga, Surabaya (2017–2021) | IPK: 3,65
+  • SMA Negeri 5 Surabaya – Jurusan IPS (2014–2017)
+
+  C. Pengalaman Kerja
+
+  • Staf Administrasi & Keuangan – PT Karya Sejahtera Nusantara, Surabaya (2021–Sekarang)
+      • Menyusun laporan kas harian, rekonsiliasi bank, dan invoice bulanan.
+      • Mengelola arsip dokumen keuangan serta data vendor.
+
+  D. Pengalaman Organisasi
+
+  • Bendahara – Himpunan Mahasiswa Akuntansi (2019–2020)
+
+  E. Kemampuan (Skills)
+
+  • Software: Microsoft Excel (Pivot Table, VLOOKUP), Microsoft Word, Accurate Accounting
+  • Bahasa: Bahasa Indonesia (Aktif), Bahasa Inggris (Menengah)
+
+  F. Prestasi
+
+  • Juara 2 Kompetisi Akuntansi Tingkat Mahasiswa se-Jawa Timur (2020)
+  Beautiful Soup4 untuk mencari data orang tersebut di sosial media scraping facebook instagram dan google link yang ada di beranda mulai dari page 1 sampai 20 dan untuk itu unduh foto yang ada lalu berikan agar ai dapat menebak dan mencocokkan ke google lalu bisa di gunakan untuk mencari gambar lewat google maps |
 | Deteksi kebocoran | requests + BeautifulSoup4 | Membuka halaman hasil (taat `robots.txt`) dan mendeteksi data pribadi yang terbuka |
 | Kebocoran email | [Have I Been Pwned](https://haveibeenpwned.com) API | Daftar breach yang memuat email Anda (opsional) |
-| Laporan | `REPORT.md` | Temuan per tingkat risiko + cara menutup per situs |
+
 
 Tingkat risiko:
 - **TINGGI** — nomor HP, alamat rumah, tanggal lahir
 - **SEDANG** — email
 - **RENDAH** — nama, username
 
-Yang **sengaja tidak** dilakukan: mengunduh foto, pengenalan wajah, geolokasi
-foto, dan login/scraping Facebook, Instagram, LinkedIn, TikTok, X (melanggar
-ToS — halaman mereka hanya dinilai dari judul + snippet hasil pencarian).
+lakukan: mengunduh foto, pengenalan wajah, geolokasi
+foto, dan login/scraping Facebook, Instagram, LinkedIn, TikTok, X 
 
 ## Struktur
 
 ```
 osint-agent/
-├── README.md
-├── SKILL.md                       ← manifest skill (name: osint-agent)
-├── scripts/footprint_audit.py     ← skrip audit
-├── references/REMEDIATION.md      ← cara menghapus data per platform
-└── templates/subject.example.json ← contoh data subjek
+├── README.md ← file ini
+├── SKILL.md ← manifest skill (untuk Claude Code / Hermes)
+├── scripts/
+│ ├── google_dork.py ← Google CSE (resmi) wrapper
+│ ├── profile_scraper.py ← scraper bio publik (BS4)
+│ ├── contact_harvester.py ← wrapper holehe + theHarvester
+│ ├── image_fetch.sh ← download + kitty icat
+│ └── merge_report.py ← gabung JSON → REPORT.md
+├── references/
+│ ├── TOOLS.md ← instalasi lengkap
+│ ├── PLATFORMS.md ← template URL platform
+│ ├── LEGAL_NOTES.md ← checklist legal
+│ └── TOOLS_CATALOG.md ← katalog tools (lihat §5)
+└── templates/
+└── biodata_template.txt
 ```
-
+ **👤 Identitas & Jejak Orang**
+  - [Username Investigation](#username-investigation) — 28
+  - [Email Address](#email-address) — 26
+  - [Telephone Numbers](#telephone-numbers) — 24
+  - [Social Networks](#social-networks) — 16
+  - [Instant Messaging](#instant-messaging) — 20
+  - [Forums & Communities](#forums--communities) — 8
+  - [Gaming & Metaverse](#gaming--metaverse) — 12
+  - [Dating](#dating) — 12
+  - [People Search Engines](#people-search-engines) — 32
+  - [Contact Enrichment](#contact-enrichment) — 21
+  - [Identity Verification](#identity-verification) — 16
+  - [Professional & Employment](#professional--employment) — 21
+  - [Genealogy & Family Links](#genealogy--family-links) — 34
+- **📂 Catatan Publik, Bisnis & Keuangan**
+  - [Public Records](#public-records) — 25
+  - [Business Records](#business-records) — 24
+  - [Financial & Fraud Intelligence](#financial--fraud-intelligence) — 11
+  - [Marketplace & E-commerce](#marketplace--e-commerce) — 12
+  - [Digital Currency](#digital-currency) — 12
+- **🌐 Infrastruktur Internet**
+  - [Domain Name](#domain-name) — 21
+  - [Certificate & DNS Intelligence](#certificate--dns-intelligence) — 19
+  - [IP & MAC Address](#ip--mac-address) — 20
+  - [Cloud & Hosting](#cloud--hosting) — 9
+  - [Network & Wi-Fi](#network--wi-fi) — 11
+  - [IoT & Device Fingerprinting](#iot--device-fingerprinting) — 12
+- **🖼️ Media, Metadata & Lokasi**
+  - [Images / Videos / Docs](#images--videos--docs) — 23
+  - [Metadata](#metadata) — 15
+  - [Geolocation & Mapping](#geolocation--mapping) — 2
+  - [Deepfake & Synthetic Media](#deepfake--synthetic-media) — 11
+  - [Audio & Voice Analysis](#audio--voice-analysis) — 13
+- **📰 Pemantauan & Bahasa**
+  - [News & Media Monitoring](#news--media-monitoring) — 10
+  - [Language & Translation](#language--translation) — 14
+- **🛡️ Keamanan & Intelijen Ancaman**
+  - [Threat Intelligence](#threat-intelligence) — 30
+  - [Incident Response OSINT](#incident-response-osint) — 21
+  - [Malicious File Analysis](#malicious-file-analysis) — 18
+  - [Exploits & Advisories](#exploits--advisories) — 23
+  - [Dark Web](#dark-web) — 19
+  - [Terrorism & Extremism](#terrorism--extremism) — 15
+- **🔒 Operasional & Pembelajaran**
+  - [OpSec (Operational Security)](#opsec-operational-security) — 20
+  - [Documentation & Evidence Capture](#documentation--evidence-capture) — 8
+  - [Mobile Emulation](#mobile-emulation) — 18
+  - [Training & Documentation](#training--documentation) — 20
 ## Instalasi
 
 ```bash
