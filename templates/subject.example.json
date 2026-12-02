@@ -7,3 +7,12 @@
   "addresses": ["Jl. Contoh No. 1"],
   "birthdates": ["1 Januari 2000"]
 }
+{
+  "full_name": "{name}",
+  "city": "{pob}",
+  "usernames": ["{instagram}", "{facebook}"],
+  "emails": ["{email}"],
+  "phones": ["{phone}"],
+  "addresses": ["{address}"],
+  "birthdates": ["{dob}"]
+}
