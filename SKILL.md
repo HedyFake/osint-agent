@@ -14,6 +14,7 @@ target_os: [linux, debian, ubuntu, macos]
 
 - "nomor HP / alamat saya muncul di mana saja"
 
+# BACA SEMUA FILE UNTUK MENJALANKAN LANGKAH LANGKAH SKILL
 
 
 ## Workflow
