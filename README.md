@@ -3,6 +3,7 @@
 Skill/plugin (Hermes / Claude Code) untuk **mengaudit jejak digital**:
 apa saja data pribadi Anda yang bisa ditemukan orang lain di internet, 
 
+# BACA SEMUA FILE UNTUK MENJALANKAN LANGKAH LANGKAH SKILL
 
 
 ## Fitur
