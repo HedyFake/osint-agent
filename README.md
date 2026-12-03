@@ -91,7 +91,8 @@ osint-agent/
 ├── README.md ← file ini
 ├── SKILL.md ← manifest skill (untuk Claude Code / Hermes)
 |── SKILL1.md
-|── SKILL2.md 
+|── SKILL2.md
+|── README2.md 
 ├── scripts/
 │ ├── google_dork.py ← Google CSE (resmi) wrapper
 │ ├── profile_scraper.py ← scraper bio publik (BS4)
@@ -139,21 +140,8 @@ osint-agent/
   - [Geolocation & Mapping](#geolocation--mapping) — 2
   - [Deepfake & Synthetic Media](#deepfake--synthetic-media) — 11
   - [Audio & Voice Analysis](#audio--voice-analysis) — 13
-- **📰 Pemantauan & Bahasa**
-  - [News & Media Monitoring](#news--media-monitoring) — 10
-  - [Language & Translation](#language--translation) — 14
-- **🛡️ Keamanan & Intelijen Ancaman**
-  - [Threat Intelligence](#threat-intelligence) — 30
-  - [Incident Response OSINT](#incident-response-osint) — 21
-  - [Malicious File Analysis](#malicious-file-analysis) — 18
-  - [Exploits & Advisories](#exploits--advisories) — 23
-  - [Dark Web](#dark-web) — 19
-  - [Terrorism & Extremism](#terrorism--extremism) — 15
-- **🔒 Operasional & Pembelajaran**
-  - [OpSec (Operational Security)](#opsec-operational-security) — 20
-  - [Documentation & Evidence Capture](#documentation--evidence-capture) — 8
-  - [Mobile Emulation](#mobile-emulation) — 18
-  - [Training & Documentation](#training--documentation) — 20
+
+
 ## Instalasi
 
 ```bash
