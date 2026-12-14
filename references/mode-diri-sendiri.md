@@ -3,14 +3,6 @@
 Cara kerjanya mencocokkan data yang **sudah diberikan pemiliknya** dengan halaman di internet.
 Tujuannya tahu apa yang terbuka, lalu menutupnya.
 
-## Izin klien
-
-- Izin lisan cukup. `klien.py baru ... --klien-hadir --keperluan "..."` mencatat waktu dan
-  keperluannya di `izin.json`, dan catatan itu muncul di laporan.
-- Cocokkan nama klien dengan KTP-nya saat ia datang, supaya tidak ada yang meminta data orang lain.
-- Izin hanya berlaku untuk data klien sendiri, bukan keluarga, pasangan, atau penagihnya.
-- Klien di bawah 18 tahun perlu izin orang tua atau wali.
-- Serahkan laporan hanya ke klien, lalu hapus `osint/<nama>/` setelah kasusnya selesai.
 
 ## Isi subject.json
 
