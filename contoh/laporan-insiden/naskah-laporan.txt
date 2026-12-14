@@ -1,0 +1,30 @@
+LAPORAN TEROR PINJOL
+
+Pelapor: Sari Contoh
+Pendamping: Pendamping Contoh
+Kerugian: Rp1.500.000 (sudah dibayar, tetapi tetap ditagih)
+
+KRONOLOGI
+- 2026-11-20 10:00: Korban memasang aplikasi Pinjol Contoh dan memberi izin akses kontak.
+- 2026-12-01 13:05: Korban mentransfer Rp1.500.000 ke rekening yang diberikan penagih.
+- 2026-12-02 20:15: Penagih mengancam menyebarkan foto KTP ke semua kontak. (bukti B01)
+- 2026-12-03 08:42: Foto KTP korban dikirim ke grup kantor oleh nomor yang sama. (bukti B02)
+
+NOMOR, AKUN, DAN SITUS YANG DIPAKAI PELAKU
+- Nomor HP: 0812-0000-0001 (WhatsApp penagih)
+- Nomor HP: +63 900 000 0000 (Telepon berulang)
+- Username: Telegram @cs_pinjolcontoh (Mengirim tagihan)
+- Rekening: Bank Contoh 0000000000 a.n. Nama Karangan (Tujuan transfer)
+- Aplikasi: Pinjol Contoh (Dipasang dari tautan SMS)
+- Situs: https://example.com/pinjam (Halaman unduh aplikasi)
+
+DATA SAYA YANG DISEBARKAN: foto KTP, daftar kontak, nama tempat kerja
+
+BUKTI
+- B01 chat-1.jpg, SHA-256 2dda443e4a6b787d98c54f17f7c674455bf850414d5536423dfcc6f9ff31eb86
+- B02 chat-2.jpg, SHA-256 ad7ba9abcdddaf1e72fed8a63b8f1c11a0da2b0cfaa95e2f2695d1eb44bfd980
+
+PERMOHONAN
+1. Memblokir nomor, akun, rekening, dan situs di atas.
+2. Meminta data pendaftar nomor, akun, dan rekening tersebut ke operator, platform, dan bank untuk menemukan pelakunya.
+3. Memproses pelakunya sesuai hukum.

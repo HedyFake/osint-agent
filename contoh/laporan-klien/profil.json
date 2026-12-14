@@ -1,0 +1,33 @@
+[
+  {
+    "url": "https://forum-contoh.example/u/budi_contoh99",
+    "situs": "forum-contoh.example",
+    "judul": "budi_contoh99",
+    "bio": "Jual beli laptop. WA 0812-0000-0000, cadangan 0857-0000-0000",
+    "paparan": [
+      "nomor HP",
+      "username"
+    ],
+    "risiko": "TINGGI",
+    "cara_tutup": "Minta admin situs menghapusnya. Untuk hasil Google, pakai myactivity.google.com/results-about-you, lalu search.google.com/search-console/remove-outdated-content setelah halaman aslinya dihapus.",
+    "foto": [
+      "foto/forum-contoh-example-01.jpg"
+    ],
+    "data_lain": [
+      "0857-0000-0000"
+    ],
+    "status": "ok"
+  },
+  {
+    "url": "https://www.instagram.com/budi_contoh99",
+    "situs": "instagram.com",
+    "judul": "",
+    "bio": "",
+    "paparan": [],
+    "risiko": "",
+    "cara_tutup": "",
+    "foto": [],
+    "data_lain": [],
+    "status": "Cek manual dari jendela penyamaran, dan pakai fitur unduh data akun untuk mengambil semua foto."
+  }
+]

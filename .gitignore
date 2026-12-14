@@ -1,4 +1,15 @@
 __pycache__/
 *.pyc
-audit_out/
+# data pribadi dan hasil: jangan pernah di-commit
+osint/
 subject.json
+/klien/
+/klien*.json
+/insiden.json
+/bukti/
+akun_*.txt
+tautan.txt
+# berkas kerja geo-sleuth
+.geo-cache/
+board.json
+intake/

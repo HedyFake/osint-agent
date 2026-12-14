@@ -5,14 +5,29 @@
   "emails": ["anda@example.com"],
   "phones": ["0812-0000-0000"],
   "addresses": ["Jl. Contoh No. 1"],
-  "birthdates": ["1 Januari 2000"]
-}
-{
-  "full_name": "{name}",
-  "city": "{pob}",
-  "usernames": ["{instagram}", "{facebook}"],
-  "emails": ["{email}"],
-  "phones": ["{phone}"],
-  "addresses": ["{address}"],
-  "birthdates": ["{dob}"]
+  "birthdates": ["1 Januari 2000", "01-01-2000"],
+  "nik": "",
+  "biodata": {
+    "Nama Panggilan": "",
+    "Tempat Lahir": "",
+    "Jenis Kelamin": "",
+    "Agama": "",
+    "Kewarganegaraan": "",
+    "Status Perkawinan": "",
+    "Golongan Darah": "",
+    "Tinggi Badan": "",
+    "Berat Badan": "",
+    "Pekerjaan": "",
+    "Pendidikan Terakhir": "",
+    "Nama Ayah": "",
+    "Nama Ibu": "",
+    "Nama Pasangan": "",
+    "Nama Anak": ""
+  },
+  "pendidikan": [
+    {"teks": "S1 Akuntansi, Universitas Contoh", "institusi": "Universitas Contoh", "periode": "2017–2021"}
+  ],
+  "karier": [
+    {"teks": "Staf Keuangan, PT Contoh", "institusi": "PT Contoh", "periode": "2021–sekarang"}
+  ]
 }

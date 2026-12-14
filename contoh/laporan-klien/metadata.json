@@ -1,0 +1,55 @@
+[
+  {
+    "file": "contoh/laporan-klien/foto-klien/liburan.jpg",
+    "rinci": {
+      "Lebar (piksel)": "900",
+      "Tinggi (piksel)": "640",
+      "Merek perangkat": "Samsung",
+      "Model perangkat": "SM-A546E",
+      "Aplikasi / versi sistem": "A546EXXU7",
+      "Waktu foto diambil": "2026:08:14 16:32:11",
+      "Panjang fokus setara 35 mm": "26",
+      "Garis lintang": "-7.7829",
+      "Garis bujur": "110.3671",
+      "Ketinggian (meter)": "113.0"
+    },
+    "gps": [
+      -7.7829,
+      110.3671
+    ],
+    "peta": "https://www.google.com/maps/search/?api=1&query=-7.7829,110.3671",
+    "risiko": "TINGGI",
+    "penjelasan": [
+      "Siapa pun yang menerima file ini bisa tahu lokasi foto diambil. Bersihkan sebelum dibagikan."
+    ]
+  },
+  {
+    "file": "contoh/laporan-klien/foto-klien/kota.jpg",
+    "rinci": {
+      "Lebar (piksel)": "900",
+      "Tinggi (piksel)": "640",
+      "Model perangkat": "SM-A546E",
+      "Nama pembuat": "Budi Contoh",
+      "Merek perangkat": "Samsung"
+    },
+    "gps": null,
+    "peta": "",
+    "risiko": "SEDANG",
+    "penjelasan": [
+      "Ada nama pemilik atau nomor seri kamera."
+    ]
+  },
+  {
+    "file": "contoh/laporan-klien/foto-klien/profil.png",
+    "rinci": {
+      "Lebar (piksel)": "700",
+      "Tinggi (piksel)": "700"
+    },
+    "gps": null,
+    "peta": "",
+    "risiko": "RENDAH",
+    "penjelasan": [
+      "Tidak ada metadata. Wajar untuk foto dari media sosial."
+    ]
+  }
+]

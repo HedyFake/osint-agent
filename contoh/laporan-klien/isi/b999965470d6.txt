@@ -1,0 +1,5 @@
+Alumni Akuntansi 2022
+Nama | Tanggal lahir | Email
+Budi Contoh | 1 Januari 2000 | budi.contoh@example.com
+Alumni Lain | - | [email lain]
+Universitas Contoh, Fakultas Ekonomi.

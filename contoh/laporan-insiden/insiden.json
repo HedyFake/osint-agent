@@ -1,0 +1,126 @@
+{
+  "mode": "insiden",
+  "contoh": true,
+  "jenis": "pinjol",
+  "judul": "Teror penagihan Pinjol Contoh",
+  "dibuat": "2026-12-14 17:44",
+  "korban": {
+    "nama": "Sari Contoh",
+    "kontak": "0812-0000-0009",
+    "pendamping": "Pendamping Contoh"
+  },
+  "kerugian": "Rp1.500.000 (sudah dibayar, tetapi tetap ditagih)",
+  "data_tersebar": [
+    "foto KTP",
+    "daftar kontak",
+    "nama tempat kerja"
+  ],
+  "kronologi": [
+    {
+      "waktu": "2026-11-20 10:00",
+      "kejadian": "Korban memasang aplikasi Pinjol Contoh dan memberi izin akses kontak.",
+      "bukti": []
+    },
+    {
+      "waktu": "2026-12-01 13:05",
+      "kejadian": "Korban mentransfer Rp1.500.000 ke rekening yang diberikan penagih.",
+      "bukti": []
+    },
+    {
+      "waktu": "2026-12-02 20:15",
+      "kejadian": "Penagih mengancam menyebarkan foto KTP ke semua kontak.",
+      "bukti": [
+        "chat-1.jpg"
+      ]
+    },
+    {
+      "waktu": "2026-12-03 08:42",
+      "kejadian": "Foto KTP korban dikirim ke grup kantor oleh nomor yang sama.",
+      "bukti": [
+        "chat-2.jpg"
+      ]
+    }
+  ],
+  "indikator": {
+    "nomor": [
+      {
+        "nilai": "0812-0000-0001",
+        "keterangan": "WhatsApp penagih",
+        "catatan": "Awalan milik Telkomsel."
+      },
+      {
+        "nilai": "+63 900 000 0000",
+        "keterangan": "Telepon berulang",
+        "catatan": "Nomor luar negeri. Laporkan lewat WhatsApp/platformnya dan polisi."
+      }
+    ],
+    "username": [
+      {
+        "platform": "Telegram",
+        "nilai": "@cs_pinjolcontoh",
+        "keterangan": "Mengirim tagihan",
+        "catatan": "Laporkan lewat fitur Laporkan di platformnya."
+      }
+    ],
+    "rekening": [
+      {
+        "bank": "Bank Contoh",
+        "nilai": "0000000000",
+        "atas_nama": "Nama Karangan",
+        "keterangan": "Tujuan transfer"
+      }
+    ],
+    "aplikasi": [
+      {
+        "nilai": "Pinjol Contoh",
+        "keterangan": "Dipasang dari tautan SMS",
+        "catatan": "Cek izinnya di OJK: telepon 157 atau ojk.go.id."
+      }
+    ],
+    "situs": [
+      {
+        "nilai": "https://example.com/pinjam",
+        "keterangan": "Halaman unduh aplikasi",
+        "teknis": {
+          "host": "example.com",
+          "terdaftar": "1995-08-14",
+          "umur_hari": 11445,
+          "registrar": "RESERVED-Internet Assigned Numbers Authority",
+          "lapor_registrar": "",
+          "ip": "172.66.147.243",
+          "hosting": "CLOUDFLARENET",
+          "negara": "",
+          "lapor_hosting": "abuse@cloudflare.com",
+          "pindai": 2817
+        }
+      }
+    ]
+  },
+  "bukti": [
+    {
+      "kode": "B01",
+      "asli": "chat-1.jpg",
+      "file": "bukti/B01.jpg",
+      "ukuran_kb": 32.5,
+      "diubah": "2026-12-14 17:40",
+      "sha256": "2dda443e4a6b787d98c54f17f7c674455bf850414d5536423dfcc6f9ff31eb86"
+    },
+    {
+      "kode": "B02",
+      "asli": "chat-2.jpg",
+      "file": "bukti/B02.jpg",
+      "ukuran_kb": 27.8,
+      "diubah": "2026-12-14 17:40",
+      "sha256": "ad7ba9abcdddaf1e72fed8a63b8f1c11a0da2b0cfaa95e2f2695d1eb44bfd980"
+    }
+  ],
+  "keluhan": [],
+  "kueri": [
+    "(\"081200000001\" OR \"+6281200000001\" OR \"0812-0000-0001\") (penipuan OR pinjol OR teror)",
+    "(\"+639000000000\" OR \"+63 900 000 0000\") (penipuan OR scam OR pinjol OR teror)",
+    "\"cs_pinjolcontoh\" (penipu OR pinjol OR teror OR scam)",
+    "\"Pinjol Contoh\" (pinjol ilegal OR teror OR OJK OR keluhan)",
+    "\"0000000000\" (penipuan OR penipu)",
+    "\"example.com\" (penipuan OR phishing)"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "judul": "Teror penagihan pinjol",
+  "jenis": "pinjol",
+  "korban": {"nama": "", "kontak": "", "pendamping": ""},
+  "kerugian": "",
+  "data_tersebar": ["foto KTP", "daftar kontak"],
+  "kronologi": [
+    {"waktu": "2026-12-01 20:15", "kejadian": "Menerima ancaman lewat WhatsApp", "bukti": ["chat-1.jpg"]}
+  ],
+  "indikator": {
+    "nomor": [{"nilai": "0812-0000-0000", "keterangan": "WhatsApp penagih"}],
+    "username": [{"platform": "Telegram", "nilai": "nama_akun", "keterangan": ""}],
+    "rekening": [{"bank": "", "nilai": "", "atas_nama": "", "keterangan": ""}],
+    "aplikasi": [{"nilai": "Nama Aplikasi", "keterangan": ""}],
+    "situs": [{"nilai": "https://contoh.com/pinjam", "keterangan": ""}],
+    "email": [],
+    "dompet": []
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "full_name": "Budi Contoh",
+  "city": "Surabaya",
+  "usernames": [
+    "budi_contoh99"
+  ],
+  "emails": [
+    "budi.contoh@example.com"
+  ],
+  "phones": [
+    "0812-0000-0000"
+  ],
+  "addresses": [
+    "Jl. Karangan No. 1, Surabaya"
+  ],
+  "birthdates": [
+    "1 Januari 2000",
+    "01-01-2000"
+  ],
+  "nik": "0000000101000001",
+  "biodata": {
+    "Nama Panggilan": "Budi",
+    "Tempat Lahir": "Surabaya",
+    "Jenis Kelamin": "Laki-laki",
+    "Agama": "Islam",
+    "Kewarganegaraan": "Indonesia",
+    "Status Perkawinan": "Belum menikah",
+    "Golongan Darah": "O",
+    "Tinggi Badan": "",
+    "Berat Badan": "",
+    "Pekerjaan": "Staf keuangan",
+    "Pendidikan Terakhir": "S1 Akuntansi",
+    "Nama Ayah": "Ahmad Karangan",
+    "Nama Ibu": "Siti Karangan",
+    "Nama Pasangan": "",
+    "Nama Anak": ""
+  },
+  "pendidikan": [
+    {
+      "teks": "SMA Contoh 1 Surabaya",
+      "institusi": "SMA Contoh 1",
+      "periode": "2015–2018"
+    },
+    {
+      "teks": "S1 Akuntansi, Universitas Contoh",
+      "institusi": "Universitas Contoh",
+      "periode": "2018–2022"
+    }
+  ],
+  "karier": [
+    {
+      "teks": "Staf keuangan, PT Contoh Sejahtera",
+      "institusi": "PT Contoh Sejahtera",
+      "periode": "2022–sekarang"
+    }
+  ]
+}

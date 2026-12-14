@@ -1,0 +1,7 @@
+Data nasabah menunggak November
+Daftar ini disebarkan agar segera membayar.
+Nama | NIK | HP | Alamat | Ibu kandung
+Orang Lain Satu | [NIK] | [nomor lain] | Surabaya | -
+Budi Contoh | [NIK] | 0812-0000-0000 | Jl. Karangan No. 1, Surabaya | Siti Karangan
+Orang Lain Dua | [NIK] | [nomor lain] | Sidoarjo | -
+Pertanyaan: [email lain]

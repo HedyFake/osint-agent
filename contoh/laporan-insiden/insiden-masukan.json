@@ -1,0 +1,81 @@
+{
+  "contoh": true,
+  "judul": "Teror penagihan Pinjol Contoh",
+  "jenis": "pinjol",
+  "korban": {
+    "nama": "Sari Contoh",
+    "kontak": "0812-0000-0009",
+    "pendamping": "Pendamping Contoh"
+  },
+  "kerugian": "Rp1.500.000 (sudah dibayar, tetapi tetap ditagih)",
+  "data_tersebar": [
+    "foto KTP",
+    "daftar kontak",
+    "nama tempat kerja"
+  ],
+  "kronologi": [
+    {
+      "waktu": "2026-12-03 08:42",
+      "kejadian": "Foto KTP korban dikirim ke grup kantor oleh nomor yang sama.",
+      "bukti": [
+        "chat-2.jpg"
+      ]
+    },
+    {
+      "waktu": "2026-11-20 10:00",
+      "kejadian": "Korban memasang aplikasi Pinjol Contoh dan memberi izin akses kontak.",
+      "bukti": []
+    },
+    {
+      "waktu": "2026-12-01 13:05",
+      "kejadian": "Korban mentransfer Rp1.500.000 ke rekening yang diberikan penagih.",
+      "bukti": []
+    },
+    {
+      "waktu": "2026-12-02 20:15",
+      "kejadian": "Penagih mengancam menyebarkan foto KTP ke semua kontak.",
+      "bukti": [
+        "chat-1.jpg"
+      ]
+    }
+  ],
+  "indikator": {
+    "nomor": [
+      {
+        "nilai": "0812-0000-0001",
+        "keterangan": "WhatsApp penagih"
+      },
+      {
+        "nilai": "+63 900 000 0000",
+        "keterangan": "Telepon berulang"
+      }
+    ],
+    "username": [
+      {
+        "platform": "Telegram",
+        "nilai": "@cs_pinjolcontoh",
+        "keterangan": "Mengirim tagihan"
+      }
+    ],
+    "rekening": [
+      {
+        "bank": "Bank Contoh",
+        "nilai": "0000000000",
+        "atas_nama": "Nama Karangan",
+        "keterangan": "Tujuan transfer"
+      }
+    ],
+    "aplikasi": [
+      {
+        "nilai": "Pinjol Contoh",
+        "keterangan": "Dipasang dari tautan SMS"
+      }
+    ],
+    "situs": [
+      {
+        "nilai": "https://example.com/pinjam",
+        "keterangan": "Halaman unduh aplikasi"
+      }
+    ]
+  }
+}

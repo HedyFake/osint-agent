@@ -1,0 +1,253 @@
+{
+  "contoh": true,
+  "mode": "diri-sendiri",
+  "nama": "Budi Contoh",
+  "izin": {
+    "dasar": "izin lisan",
+    "pemeriksaan": "diminta klien sendiri, 2026-12-14 17:30, keperluan: diteror pinjol"
+  },
+  "subjek": {
+    "full_name": "Budi Contoh",
+    "city": "Surabaya",
+    "usernames": [
+      "budi_contoh99"
+    ],
+    "emails": [
+      "budi.contoh@example.com"
+    ],
+    "phones": [
+      "0812-0000-0000"
+    ],
+    "addresses": [
+      "Jl. Karangan No. 1, Surabaya"
+    ],
+    "birthdates": [
+      "1 Januari 2000",
+      "01-01-2000"
+    ],
+    "nik": "0000000101000001",
+    "biodata": {
+      "Nama Panggilan": "Budi",
+      "Tempat Lahir": "Surabaya",
+      "Jenis Kelamin": "Laki-laki",
+      "Agama": "Islam",
+      "Kewarganegaraan": "Indonesia",
+      "Status Perkawinan": "Belum menikah",
+      "Golongan Darah": "O",
+      "Tinggi Badan": "",
+      "Berat Badan": "",
+      "Pekerjaan": "Staf keuangan",
+      "Pendidikan Terakhir": "S1 Akuntansi",
+      "Nama Ayah": "Ahmad Karangan",
+      "Nama Ibu": "Siti Karangan",
+      "Nama Pasangan": "",
+      "Nama Anak": ""
+    },
+    "pendidikan": [
+      {
+        "teks": "SMA Contoh 1 Surabaya",
+        "institusi": "SMA Contoh 1",
+        "periode": "2015–2018"
+      },
+      {
+        "teks": "S1 Akuntansi, Universitas Contoh",
+        "institusi": "Universitas Contoh",
+        "periode": "2018–2022"
+      }
+    ],
+    "karier": [
+      {
+        "teks": "Staf keuangan, PT Contoh Sejahtera",
+        "institusi": "PT Contoh Sejahtera",
+        "periode": "2022–sekarang"
+      }
+    ]
+  },
+  "dibuat": "2026-12-14 18:03",
+  "akun_username": {
+    "budi_contoh99": [
+      "https://forum-contoh.example/u/budi_contoh99",
+      "https://www.instagram.com/budi_contoh99",
+      "https://musik-contoh.example/budi_contoh99",
+      "https://game-contoh.example/pemain/budi_contoh99"
+    ]
+  },
+  "temuan": [
+    {
+      "url": "https://www.facebook.com/groups/contoh/posts/789",
+      "judul": "Grup Info Warga Contoh | Facebook",
+      "paparan": [
+        "nama",
+        "nomor HP"
+      ],
+      "status": "",
+      "tanggal": "2026-12-02",
+      "risiko": "TINGGI",
+      "cara_tutup": "Facebook: Pengaturan > Pusat Privasi. Ubah siapa yang bisa melihat info kontak dan daftar teman menjadi Hanya saya, dan matikan tautan profil dari mesin pencari. Bila diunggah orang lain, pakai Laporkan unggahan dan pilih pelanggaran privasi.",
+      "kutipan": [
+        "…Contoh | Facebook Beranda Login Yang kenal Budi Contoh tolong sampaikan, WA-nya 0812-0000-0000. 12 komentar, 3 kali dibagikan Hak cipta situs contoh…"
+      ],
+      "isi": "isi/900c610c9f66.txt"
+    },
+    {
+      "url": "https://kampus-contoh.example/alumni-2022",
+      "judul": "Daftar alumni 2022",
+      "paparan": [
+        "nama",
+        "email",
+        "tanggal lahir",
+        "pendidikan"
+      ],
+      "status": "",
+      "deskripsi": "Data alumni Program Studi Akuntansi",
+      "penulis": "Universitas Contoh",
+      "tanggal": "2023-01-15",
+      "risiko": "TINGGI",
+      "cara_tutup": "Minta admin situs menghapusnya. Untuk hasil Google, pakai myactivity.google.com/results-about-you, lalu search.google.com/search-console/remove-outdated-content setelah halaman aslinya dihapus.",
+      "kutipan": [
+        "…Login Alumni Akuntansi 2022 Nama Tanggal lahir Email Budi Contoh 1 Januari 2000 budi.contoh@example.com Alumni Lain - [email lain] Universitas Contoh, Fakultas Ekonomi. Hak cipta situs contoh…"
+      ],
+      "isi": "isi/b999965470d6.txt"
+    },
+    {
+      "url": "https://grup-contoh.example/post/456",
+      "judul": "Unggahan penagih di grup jual beli",
+      "paparan": [
+        "nama",
+        "nomor HP"
+      ],
+      "status": "",
+      "deskripsi": "Grup Jual Beli Surabaya (contoh)",
+      "penulis": "Akun Penagih Contoh",
+      "tanggal": "2026-12-01",
+      "risiko": "TINGGI",
+      "cara_tutup": "Minta admin situs menghapusnya. Untuk hasil Google, pakai myactivity.google.com/results-about-you, lalu search.google.com/search-console/remove-outdated-content setelah halaman aslinya dihapus.",
+      "kutipan": [
+        "… Login Awas, Budi Contoh kabur dari utang. Yang kenal tolong sampaikan. Hubungi 0812-0000-0000 atau saudaranya [nomor lain]. Komentar Anggota A: Ini sudah dilaporkan ke admin. Anggota B: Jangan sebar data orang. Hak cipt…"
+      ],
+      "isi": "isi/cb857d5f1f0a.txt"
+    },
+    {
+      "url": "https://dokumen-contoh.example/doc/123/data-nasabah",
+      "judul": "Data nasabah menunggak",
+      "paparan": [
+        "nama",
+        "nomor HP",
+        "alamat",
+        "NIK",
+        "nama ibu"
+      ],
+      "status": "",
+      "deskripsi": "Dokumen diunggah pengguna anonim, 4 halaman",
+      "penulis": "anonim_77",
+      "tanggal": "2026-11-28",
+      "risiko": "TINGGI",
+      "cara_tutup": "Minta admin situs menghapusnya. Untuk hasil Google, pakai myactivity.google.com/results-about-you, lalu search.google.com/search-console/remove-outdated-content setelah halaman aslinya dihapus.",
+      "kutipan": [
+        "…mat Ibu kandung Orang Lain Satu [NIK] [nomor lain] Surabaya - Budi Contoh [NIK] 0812-0000-0000 Jl. Karangan No. 1, Surabaya Siti Karangan Orang Lain Dua [NIK] [nomor lain] Sidoarjo - Pertanyaan: [email lain] Hak cipta si…"
+      ],
+      "isi": "isi/ce67d96e67a7.txt"
+    },
+    {
+      "url": "https://berita-contoh.example/lomba-akuntansi",
+      "judul": "Tim Universitas Contoh juara lomba akuntansi",
+      "paparan": [
+        "nama",
+        "pendidikan"
+      ],
+      "status": "",
+      "deskripsi": "Juara dua tingkat nasional",
+      "penulis": "Redaksi Contoh",
+      "tanggal": "2021-10-09",
+      "risiko": "RENDAH",
+      "cara_tutup": "Minta admin situs menghapusnya. Untuk hasil Google, pakai myactivity.google.com/results-about-you, lalu search.google.com/search-console/remove-outdated-content setelah halaman aslinya dihapus.",
+      "kutipan": [
+        "…tas Contoh meraih juara dua lomba akuntansi tingkat nasional. Tim beranggotakan Budi Contoh dan dua rekannya. Mereka berlatih selama tiga bulan. Hak cipta situs contoh…"
+      ],
+      "isi": "isi/731a1fa3ec73.txt"
+    },
+    {
+      "url": "https://arsip-contoh.example/lama",
+      "judul": "Profil budi_contoh99",
+      "paparan": [
+        "username"
+      ],
+      "status": "tidak bisa dibuka (ConnectionError)",
+      "risiko": "RENDAH",
+      "cara_tutup": "Minta admin situs menghapusnya. Untuk hasil Google, pakai myactivity.google.com/results-about-you, lalu search.google.com/search-console/remove-outdated-content setelah halaman aslinya dihapus.",
+      "kutipan": [
+        "…Profil budi_contoh99 …"
+      ],
+      "isi": "isi/dbd69633db0f.txt"
+    }
+  ],
+  "pencarian": {
+    "\"Budi Contoh\"": [
+      "https://dokumen-contoh.example/doc/123/data-nasabah",
+      "https://grup-contoh.example/post/456",
+      "https://berita-contoh.example/lomba-akuntansi",
+      "https://pantun-contoh.example/budi"
+    ],
+    "\"Budi Contoh\" \"Surabaya\"": [
+      "https://grup-contoh.example/post/456",
+      "https://toko-contoh.example/laptop"
+    ],
+    "\"Budi Contoh\" site:facebook.com": [
+      "https://www.facebook.com/groups/contoh/posts/789"
+    ],
+    "\"Budi Contoh\" site:instagram.com": [],
+    "\"Budi Contoh\" site:linkedin.com": [],
+    "\"Budi Contoh\" (filetype:pdf OR filetype:docx OR filetype:xlsx)": [
+      "https://dokumen-contoh.example/doc/123/data-nasabah",
+      "https://kampus-contoh.example/alumni-2022"
+    ],
+    "intext:\"Budi Contoh\" site:scribd.com": [
+      "https://dokumen-contoh.example/doc/123/data-nasabah"
+    ],
+    "intext:\"budi_contoh99\" site:scribd.com": [],
+    "intext:\"budi.contoh@example.com\" site:scribd.com": [],
+    "\"budi.contoh@example.com\"": [
+      "https://kampus-contoh.example/alumni-2022"
+    ],
+    "\"081200000000\" OR \"+6281200000000\" OR \"0812-0000-0000\"": [
+      "https://dokumen-contoh.example/doc/123/data-nasabah",
+      "https://grup-contoh.example/post/456",
+      "https://www.facebook.com/groups/contoh/posts/789"
+    ],
+    "\"Jl. Karangan No. 1, Surabaya\"": [],
+    "\"budi_contoh99\"": [
+      "https://arsip-contoh.example/lama"
+    ]
+  },
+  "pencarian_manual": [],
+  "tidak_cocok": [
+    {
+      "url": "https://pantun-contoh.example/budi",
+      "judul": "Contoh pantun budi pekerti",
+      "paparan": [],
+      "status": "",
+      "deskripsi": "Kumpulan pantun"
+    },
+    {
+      "url": "https://toko-contoh.example/laptop",
+      "judul": "Jual laptop bekas Surabaya",
+      "paparan": [],
+      "status": "",
+      "deskripsi": "Aneka laptop bekas bergaransi"
+    }
+  ],
+  "belum_terbuka": [],
+  "kebocoran": {
+    "budi.contoh@example.com": [
+      {
+        "nama": "Toko Contoh",
+        "tanggal": "2024-05-10",
+        "data": [
+          "Alamat email",
+          "Kata sandi",
+          "Nomor HP"
+        ]
+      }
+    ]
+  }
+}
