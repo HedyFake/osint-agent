@@ -2,8 +2,8 @@
 
 Skill untuk Hermes Agent dan Claude Code dengan tiga mode:
 
-- **Diri sendiri atau klien**: cari tahu data pribadi yang terbuka di internet (username,
-  email, nomor HP, alamat, foto, dokumen), lalu cara menutupnya. Untuk klien, izin lisan dicatat otomatis.
+- **Diri SESEORANG**: cari tahu data pribadi yang terbuka di internet (username,
+  email, nomor HP, alamat, foto, dokumen),
 - **Laporan insiden**: untuk korban teror, pinjol, penipuan, atau pemerasan. Menelusuri keluhan lain
   tentang nomor, username, rekening, dan situs pelaku, lalu menyusun bukti dan naskah laporan.
 - **Tokoh publik**: susun biografi pejabat, artis, atau tokoh lain dari sumber terbuka, dengan foto
@@ -45,7 +45,7 @@ python3 scripts/klien.py teror "Nama Klien" --nomor 0812xxxx --cerita "Mengancam
 python3 scripts/klien.py pola      # peneror yang menyerang beberapa klien
 ```
 
-**Data klien yang terbuka di internet**
+**Data  yang terbuka di internet**
 
 ```bash
 python3 scripts/klien.py baru "Nama Klien" --klien-hadir --keperluan "diteror pinjol"
@@ -66,8 +66,8 @@ python3 scripts/buat_laporan.py osint/<nama>
 ```
 SKILL.md                       alur utama untuk AI
 references/
-  mode-diri-sendiri.md         rincian mode diri sendiri dan klien
-  alur-lengkap.md              urutan langkah dan tool untuk laporan klien lengkap
+  mode-diri-sendiri.md         rincian mode diri sendiri dan 
+  alur-lengkap.md              urutan langkah dan tool untuk laporan lengkap
   mode-tokoh-publik.md         rincian mode tokoh publik
   mode-insiden.md              rincian laporan insiden dan kanal lapor
   geolokasi.md                 menebak lokasi foto sendiri
@@ -75,7 +75,7 @@ references/
   platforms.md                 pola URL profil
   direktori-osint.md           direktori sumber OSINT
 scripts/
-  klien.py                     kelola dan proses banyak klien
+  klien.py                     kelola dan proses banyak 
   laporan_insiden.py           laporan untuk korban teror/penipuan
   browser_hermes.py            jalankan kueri di browser Hermes dan simpan halamannya
   audit_diri.py                username, pencarian Google, kebocoran email
